@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="halith-smh.gif" width="100%" alt="halith-smh" />
+  <img src="halith-smh.webp" width="100%" alt="halith-smh" />
 </div>
 
 <br/>
